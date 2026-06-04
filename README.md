@@ -14,9 +14,39 @@
 
 Software Engineer with **5+ years** of experience delivering production-grade mobile applications. Published **50+ apps** on Google Play Store and Apple App Store across multiple industries — fintech, e-commerce, health, logistics, and entertainment.
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><b>50+</b><br/><sub>Apps Published</sub></td>
+<td align="center"><b>5+</b><br/><sub>Years Experience</sub></td>
+<td align="center"><b>iOS · Android</b><br/><sub>Cross-Platform</sub></td>
+<td align="center"><b>5+</b><br/><sub>Industries</sub></td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## Featured Projects
+
+<sub>A selection of shipped products across the years — tap any to expand. 🚀</sub>
+
+### 2026
+
+<details open>
+<summary><b>LekBox — Smart Shopping Made Easy</b></summary>
+<br/>
+
+> A modern e-commerce platform delivering a smarter, easier, and more rewarding shopping experience across Saudi Arabia — a wide range of products across home essentials, toys, stationery, accessories, electronics, cleaning, and lifestyle, with competitive pricing, smart search, secure checkout, and order tracking.
+
+[![Play Store](https://img.shields.io/badge/Play_Store-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.lekbox.app)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/id/app/lekbox/id6753334727)
+
+</details>
+
+---
 
 ### 2025
 
