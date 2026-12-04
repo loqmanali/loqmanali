@@ -1,6 +1,4 @@
-# Loqman Ali
-
-**Mobile App Architect - Flutter Specialist**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Loqman Ali — Mobile App Architect, Flutter Specialist" width="100%"></picture>
 
 I ship Flutter apps to Google Play and the App Store (5+ years, 50+ apps published), and I publish the tools I build them with.
 
@@ -206,6 +204,16 @@ Also on GitHub and pub.dev:
 - **[adaptive_design](https://pub.dev/packages/adaptive_design)**: adaptive and responsive UI helpers, 1.0.0 (2024).
 - **[all_country_code](https://pub.dev/packages/all_country_code)**: country code picker with search, 3.0.0+5 (2024).
 
-Flutter, Dart, Riverpod, BLoC, GetX, go_router, Firebase, REST, GraphQL, Android, iOS, MCP.
+## Tech stack
+
+<img src="assets/chip-flutter.svg" alt="Flutter" width="72" height="28"> <img src="assets/chip-dart.svg" alt="Dart" width="51" height="28"> <img src="assets/chip-riverpod.svg" alt="Riverpod" width="80" height="28"> <img src="assets/chip-bloc.svg" alt="BLoC" width="55" height="28"> <img src="assets/chip-getx.svg" alt="GetX" width="53" height="28"> <img src="assets/chip-go_router.svg" alt="go_router" width="85" height="28"> <img src="assets/chip-firebase.svg" alt="Firebase" width="80" height="28"> <img src="assets/chip-rest.svg" alt="REST" width="57" height="28"> <img src="assets/chip-graphql.svg" alt="GraphQL" width="76" height="28"> <img src="assets/chip-android.svg" alt="Android" width="72" height="28"> <img src="assets/chip-ios.svg" alt="iOS" width="46" height="28"> <img src="assets/chip-mcp.svg" alt="MCP" width="48" height="28">
+
+## GitHub activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-contributions-dark.svg"><img src="assets/stats-contributions-light.svg" alt="Total contributions on GitHub" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-streak-dark.svg"><img src="assets/stats-streak-light.svg" alt="Current contribution streak in days" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-longest-dark.svg"><img src="assets/stats-longest-light.svg" alt="Longest contribution streak in days" width="270"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark.svg"><img src="assets/stats-languages-light.svg" alt="Top languages by code size in public repositories" width="270"></picture>
+
+Updated daily by a workflow in this repository.
 
 [WhatsApp](http://Wa.me/+6281295486104) · [LinkedIn](https://www.linkedin.com/in/loqman-ali-057484139/) · [Facebook](https://www.facebook.com/profile.php?id=100044662612361) · [Email](mailto:grahyy1@gmail.com)
