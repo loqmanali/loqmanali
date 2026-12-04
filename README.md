@@ -212,8 +212,6 @@ Also on GitHub and pub.dev:
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-contributions-dark.svg"><img src="assets/stats-contributions-light.svg" alt="Total contributions on GitHub" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-streak-dark.svg"><img src="assets/stats-streak-light.svg" alt="Current contribution streak in days" width="270"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-longest-dark.svg"><img src="assets/stats-longest-light.svg" alt="Longest contribution streak in days" width="270"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark.svg"><img src="assets/stats-languages-light.svg" alt="Top languages by code size in public repositories" width="270"></picture>
-
 Updated daily by a workflow in this repository.
 
 [WhatsApp](http://Wa.me/+6281295486104) · [LinkedIn](https://www.linkedin.com/in/loqman-ali-057484139/) · [Facebook](https://www.facebook.com/profile.php?id=100044662612361) · [Email](mailto:grahyy1@gmail.com)
