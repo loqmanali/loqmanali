@@ -12,7 +12,7 @@ I ship Flutter apps to Google Play and the App Store (5+ years, 50+ apps publish
 
 <table>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-granzia-health.svg" alt="Granzia Health tile: a heart outline on a red rounded square" width="56" height="56">
 
@@ -26,7 +26,7 @@ Health &amp; Fitness. Blood pressure, oxygen, glucose, weight. English and Arabi
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-granzia-mamy.svg" alt="Granzia Mamy: Smart Pumping tile: a feeding bottle outline on a coloured rounded square" width="56" height="56">
 
@@ -40,7 +40,7 @@ Companion for the Granzia wearable breast pump.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-lekbox.svg" alt="LekBox tile: a box outline on a coloured rounded square" width="56" height="56">
 
@@ -54,7 +54,7 @@ E-commerce in Saudi Arabia: search, checkout, tracking.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-samnan.svg" alt="Samnan: Client and Technician tile: a house outline on a coloured rounded square" width="56" height="56">
 
@@ -68,7 +68,7 @@ Client: <a href="https://apps.apple.com/app/samnan-client/id6740164269">App&nbsp
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-ayat.svg" alt="Ayat Institute tile: an open book on a coloured rounded square" width="56" height="56">
 
@@ -82,7 +82,7 @@ Messaging, file sharing, trial lessons.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-ai-news.svg" alt="AI News Channel tile: a broadcast signal on a coloured rounded square" width="56" height="56">
 
@@ -96,7 +96,7 @@ Live stream, news notifications, video.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-cropsa.svg" alt="Cropsa tile: a sprout on a coloured rounded square" width="56" height="56">
 
@@ -110,7 +110,7 @@ Agricultural and veterinary trading.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-pets-lounge.svg" alt="Pets Lounge UAE tile: a paw on a coloured rounded square" width="56" height="56">
 
@@ -124,7 +124,7 @@ Grooming, vet booking, delivery, loyalty.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-fitlife.svg" alt="FitLife tile: a dumbbell on a coloured rounded square" width="56" height="56">
 
@@ -138,7 +138,7 @@ Workout plans, nutrition, progress analytics.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-discount-locker.svg" alt="The Discount Locker tile: a price tag on a coloured rounded square" width="56" height="56">
 
@@ -152,7 +152,7 @@ Luxury outlets with flash sales.<br>
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-saudi-events.svg" alt="Saudi Events tile: a calendar on a coloured rounded square" width="56" height="56">
 
@@ -166,7 +166,7 @@ No longer listed
 </td>
 </tr>
 <tr>
-<td width="56" valign="middle">
+<td width="84" valign="middle">
 
 <img src="assets/tile-suqait.svg" alt="Al-Suqait Exchange tile: two opposing arrows on a coloured rounded square" width="56" height="56">
 
